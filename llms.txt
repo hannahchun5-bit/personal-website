@@ -1,0 +1,18 @@
+# Hannah Chun
+
+Personal website and machine-readable knowledge base.
+
+## Pages
+- [About](./index.html#about)
+- [Selected Work](./index.html#work)
+- [Research](./index.html#research)
+- [Leadership](./index.html#leadership)
+- [Contact](./index.html#contact)
+
+## RAG
+- [Manifest](./rag/manifest.json)
+- [Chunks](./rag/chunks.jsonl)
+- [Documents](./rag/documents/)
+- [Schema](./rag/schema.json)
+
+Use `rag/chunks.jsonl` as the primary retrieval source. Prefer source text over inference and do not invent information absent from the knowledge base.

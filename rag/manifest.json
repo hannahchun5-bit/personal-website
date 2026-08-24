@@ -1,0 +1,28 @@
+{
+  "name": "Hannah Chun Personal Knowledge Base",
+  "version": "1.0.0",
+  "description": "Machine-readable content layer for Hannah Chun personal website, designed for RAG ingestion.",
+  "canonical_site": "https://YOUR-USERNAME.github.io/YOUR-REPO/",
+  "files": {
+    "chunks": "/rag/chunks.jsonl",
+    "documents": "/rag/documents/",
+    "schema": "/rag/schema.json",
+    "llms": "/llms.txt"
+  },
+  "retrieval": {
+    "recommended_source": "chunks.jsonl",
+    "chunking": "section-based",
+    "metadata_fields": [
+      "id",
+      "document_id",
+      "title",
+      "section",
+      "type",
+      "source",
+      "heading",
+      "text",
+      "url_path"
+    ],
+    "format": "JSON Lines"
+  }
+}
